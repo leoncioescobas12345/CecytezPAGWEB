@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>CONTACTO</title>
+    <link rel="icon" type="image/png" href="imagenes/Logos/Cecytez_Icono.png">
+    <link type="text/css" rel="stylesheet" href="estilos.css">
+    <script src="videos/Oculto/Inusual.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="supabase-config.js" defer></script>
+    <script src="contacto.js" defer></script>
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="Encabezado">
+        <a class="Green" href="https://youtu.be/4mdWb9dOy1U?si=xvKHtk27y6eFg0fr" title="?" aria-label="?"></a>
+        <a class="Secret" href="https://youtu.be/xMOytO1lMRs?si=4rGJc5JqZlTXNtfc" title="y̸̡̬o̸̡̡͈͓͓̦̭̺ͪͮ͒̈́̆̽͛̕̕͠ù̕ŗ̮͚̥̘͚̝̹̥̪̅̽ͯͤͮ̿͛ͤ͋ͤͪ̅̍͟͜͝ p͝r̡̖̼͈̺̗̻̀̈́̎ͫͦ̎̋̓͂͡͡o̴̙͇̜͛ͦ͋ͭ͒̚͘͡ͅm̥͍̲ͯ̇͋ḭ̸̵̵̡̘̗͖̭͎̘ͦ̂͆ͫ̈ͤ̈̚̕̕̚͞͞se̸̵̢̹̜͖̹͚̿́ͧͩ" aria-label="y̸̡̬o̸̡̡͈͓͓̦̭̺ͪͮ͒̈́̆̽͛̕̕͠ù̕ŗ̮͚̥̘͚̝̹̥̪̅̽ͯͤͮ̿͛ͤ͋ͤͪ̅̍͟͜͝ p͝r̡̖̼͈̺̗̻̀̈́̎ͫͦ̎̋̓͂͡͡o̴̙͇̜͛ͦ͋ͭ͒̚͘͡ͅm̥͍̲ͯ̇͋ḭ̸̵̵̡̘̗͖̭͎̘ͦ̂͆ͫ̈ͤ̈̚̕̕̚͞͞se̸̵̢̹̜͖̹͚̿́ͧͩ"></a>
+        <div id="Menu">
+          <ul id="lista_menu">
+            <li id="emenu"><a href="index.html" title="CECyTEZ" target="_top">Bienvenida</a></li>
+            <li id="emenu"><a href="AD.html" title="AD" target="_top">Animacion Digital</a></li>
+            <li id="emenu"><a href="ALI.html" title="ALI" target="_top">Alimentos</a></li>
+            <li id="emenu"><a href="MA.html" title="MA" target="_top">Mantenimiento Automotriz</a></li>
+            <li id="emenu"><a href="VENT.html" title="VENT" target="_top">Ventas</a></li>
+            <li id="emenu"><a href="CONTACTO.html" title="CONTACTO" target="_top">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="Contenido">
+        <div id="Titulo">
+          <h1>CONTACTOS</h1>
+        </div>
+        <br>
+        <img id="ImagenContacto" src="imagenes/Gatos/Gato_Contacto.png" alt="Ramirez y mi numero?">
+        <section id="ComentariosSupabase" aria-labelledby="TituloComentarios">
+          <h2 id="TituloComentarios">Comunidad CECyTEZ</h2>
+          <p>Regístrate o inicia sesión para compartir un comentario.</p>
+          <p id="EstadoSupabase" role="status" aria-live="polite">Conectando con la base de datos...</p>
+
+          <div id="PanelAutenticacion" class="supabase-panel">
+            <form id="FormularioRegistro" class="supabase-form">
+              <h3>Crear cuenta</h3>
+              <label for="NombreRegistro">Nombre para mostrar</label>
+              <input id="NombreRegistro" name="nombre" type="text" minlength="2" maxlength="40" autocomplete="nickname" required>
+              <label for="CorreoRegistro">Correo electrónico</label>
+              <input id="CorreoRegistro" name="email" type="email" autocomplete="email" required>
+              <label for="ContrasenaRegistro">Contraseña (mínimo 8 caracteres)</label>
+              <input id="ContrasenaRegistro" name="password" type="password" minlength="8" autocomplete="new-password" required>
+              <button type="submit">Registrarme</button>
+            </form>
+
+            <form id="FormularioInicio" class="supabase-form">
+              <h3>Iniciar sesión</h3>
+              <label for="CorreoInicio">Correo electrónico</label>
+              <input id="CorreoInicio" name="email" type="email" autocomplete="email" required>
+              <label for="ContrasenaInicio">Contraseña</label>
+              <input id="ContrasenaInicio" name="password" type="password" autocomplete="current-password" required>
+              <button type="submit">Iniciar sesión</button>
+            </form>
+          </div>
+
+          <div id="PanelUsuario" class="supabase-panel" hidden>
+            <p id="UsuarioActual"></p>
+            <button id="BotonCerrarSesion" type="button">Cerrar sesión</button>
+            <form id="FormularioComentario" class="supabase-form">
+              <label for="TextoComentario">Tu comentario</label>
+              <textarea id="TextoComentario" name="comentario" maxlength="1000" rows="4"></textarea>
+              <label for="ImagenComentario">Imagen o GIF (opcional)</label>
+              <input id="ImagenComentario" name="imagen" type="file" accept="image/jpeg,image/png,image/gif,image/webp">
+              <small>Máximo 5 MB. JPG, PNG, GIF o WebP.</small>
+              <img id="VistaPreviaImagen" class="imagen-previa" alt="Vista previa de la imagen" hidden>
+              <button type="submit">Publicar comentario</button>
+            </form>
+          </div>
+
+          <h3>Comentarios recientes</h3>
+          <ul id="ListaComentarios" aria-live="polite"></ul>
+        </section>
+      </div>
+      <div id="Pie"><br>
+        JESUS LEONEL HERNANDEZ SOTO<br>
+        5 "AD"<br>
+        CECyTEZ Lazaro Cardenas<br>
+        Dererchos Reservados</div>
+    </div>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    
+
+
+
+    <a class="boton-inusual" href="https://bambo0zeld.itch.io/unusual-critter-detected" title="Me encontraste... 1click para activar la musica. 2clicks descubrelo tu mismo." role="button" aria-label="Activar o pausar música; doble clic para abrir el enlace" aria-pressed="false">
+      <img class="inusual-normal" src="videos/Oculto/inusual_N.png" alt="">
+      <img class="inusual-gif" src="videos/Oculto/inusual_P.gif" alt="" aria-hidden="true">
+    </a>
+    <audio id="audio-inusual" src="videos/Oculto/UNUSUAL%20CRITTER%20DETECTED!.mp3" preload="auto" loop hidden></audio>
+  </body>
+</html>
